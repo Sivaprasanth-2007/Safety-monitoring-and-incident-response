@@ -1,0 +1,6 @@
+{
+  "name": "Safety Monitoring & Incident Response System",
+  "description": "Enterprise-grade safety monitoring platform integrating real-time AI computer vision simulation, digital geofencing, immutable blockchain ID records, and automated incident response.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
